@@ -1,0 +1,4197 @@
+{
+  "s1_01": [
+    {
+      "word": "a",
+      "start": 0.31,
+      "end": 0.4
+    },
+    {
+      "word": "woman",
+      "start": 0.4,
+      "end": 0.81
+    },
+    {
+      "word": "is",
+      "start": 0.81,
+      "end": 1.05
+    },
+    {
+      "word": "reading",
+      "start": 1.05,
+      "end": 1.36
+    },
+    {
+      "word": "a",
+      "start": 1.36,
+      "end": 1.42
+    },
+    {
+      "word": "book",
+      "start": 1.42,
+      "end": 1.82
+    }
+  ],
+  "s1_02": [
+    {
+      "word": "the",
+      "start": 0.24,
+      "end": 0.4
+    },
+    {
+      "word": "boy",
+      "start": 0.4,
+      "end": 0.8
+    },
+    {
+      "word": "is",
+      "start": 0.83,
+      "end": 0.98
+    },
+    {
+      "word": "playing",
+      "start": 0.98,
+      "end": 1.47
+    },
+    {
+      "word": "with",
+      "start": 1.47,
+      "end": 1.64
+    },
+    {
+      "word": "a",
+      "start": 1.64,
+      "end": 1.69
+    },
+    {
+      "word": "ball",
+      "start": 1.69,
+      "end": 2.14
+    }
+  ],
+  "s1_03": [
+    {
+      "word": "two",
+      "start": 0.23,
+      "end": 0.5
+    },
+    {
+      "word": "children",
+      "start": 0.5,
+      "end": 1.04
+    },
+    {
+      "word": "are",
+      "start": 1.04,
+      "end": 1.2
+    },
+    {
+      "word": "walking",
+      "start": 1.2,
+      "end": 1.7
+    },
+    {
+      "word": "together",
+      "start": 1.7,
+      "end": 2.3
+    }
+  ],
+  "s1_04": [
+    {
+      "word": "a",
+      "start": 0.24,
+      "end": 0.39
+    },
+    {
+      "word": "man",
+      "start": 0.39,
+      "end": 0.73
+    },
+    {
+      "word": "is",
+      "start": 0.73,
+      "end": 0.93
+    },
+    {
+      "word": "drinking",
+      "start": 0.93,
+      "end": 1.32
+    },
+    {
+      "word": "some",
+      "start": 1.32,
+      "end": 1.49
+    },
+    {
+      "word": "coffee",
+      "start": 1.49,
+      "end": 1.94
+    }
+  ],
+  "s1_05": [
+    {
+      "word": "the",
+      "start": 0.19,
+      "end": 0.32
+    },
+    {
+      "word": "girl",
+      "start": 0.32,
+      "end": 0.67
+    },
+    {
+      "word": "is",
+      "start": 0.67,
+      "end": 0.8
+    },
+    {
+      "word": "looking",
+      "start": 0.8,
+      "end": 1.14
+    },
+    {
+      "word": "out",
+      "start": 1.14,
+      "end": 1.33
+    },
+    {
+      "word": "the",
+      "start": 1.33,
+      "end": 1.41
+    },
+    {
+      "word": "window",
+      "start": 1.41,
+      "end": 1.86
+    }
+  ],
+  "s1_06": [
+    {
+      "word": "a",
+      "start": 0.31,
+      "end": 0.38
+    },
+    {
+      "word": "woman",
+      "start": 0.38,
+      "end": 0.78
+    },
+    {
+      "word": "is",
+      "start": 0.78,
+      "end": 1.01
+    },
+    {
+      "word": "talking",
+      "start": 1.01,
+      "end": 1.43
+    },
+    {
+      "word": "on",
+      "start": 1.43,
+      "end": 1.54
+    },
+    {
+      "word": "the",
+      "start": 1.54,
+      "end": 1.61
+    },
+    {
+      "word": "phone",
+      "start": 1.61,
+      "end": 1.98
+    }
+  ],
+  "s1_07": [
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.39
+    },
+    {
+      "word": "dog",
+      "start": 0.39,
+      "end": 0.86
+    },
+    {
+      "word": "is",
+      "start": 0.86,
+      "end": 1.06
+    },
+    {
+      "word": "sleeping",
+      "start": 1.06,
+      "end": 1.53
+    },
+    {
+      "word": "on",
+      "start": 1.53,
+      "end": 1.68
+    },
+    {
+      "word": "the",
+      "start": 1.68,
+      "end": 1.76
+    },
+    {
+      "word": "floor",
+      "start": 1.76,
+      "end": 2.27
+    }
+  ],
+  "s1_08": [
+    {
+      "word": "a",
+      "start": 0.27,
+      "end": 0.31
+    },
+    {
+      "word": "young",
+      "start": 0.31,
+      "end": 0.62
+    },
+    {
+      "word": "man",
+      "start": 0.62,
+      "end": 0.99
+    },
+    {
+      "word": "is",
+      "start": 1.11,
+      "end": 1.26
+    },
+    {
+      "word": "riding",
+      "start": 1.26,
+      "end": 1.67
+    },
+    {
+      "word": "a",
+      "start": 1.67,
+      "end": 1.72
+    },
+    {
+      "word": "bicycle",
+      "start": 1.72,
+      "end": 2.32
+    }
+  ],
+  "s1_09": [
+    {
+      "word": "the",
+      "start": 0.14,
+      "end": 0.29
+    },
+    {
+      "word": "children",
+      "start": 0.29,
+      "end": 0.8
+    },
+    {
+      "word": "are",
+      "start": 0.8,
+      "end": 0.91
+    },
+    {
+      "word": "playing",
+      "start": 0.91,
+      "end": 1.42
+    },
+    {
+      "word": "in",
+      "start": 1.42,
+      "end": 1.53
+    },
+    {
+      "word": "the",
+      "start": 1.53,
+      "end": 1.62
+    },
+    {
+      "word": "park",
+      "start": 1.62,
+      "end": 2.11
+    }
+  ],
+  "s1_10": [
+    {
+      "word": "is",
+      "start": 0.25,
+      "end": 0.41
+    },
+    {
+      "word": "the",
+      "start": 0.41,
+      "end": 0.5
+    },
+    {
+      "word": "woman",
+      "start": 0.5,
+      "end": 0.88
+    },
+    {
+      "word": "reading",
+      "start": 0.88,
+      "end": 1.23
+    },
+    {
+      "word": "a",
+      "start": 1.23,
+      "end": 1.3
+    },
+    {
+      "word": "book",
+      "start": 1.3,
+      "end": 1.76
+    }
+  ],
+  "s1_11": [
+    {
+      "word": "are",
+      "start": 0.3,
+      "end": 0.38
+    },
+    {
+      "word": "the",
+      "start": 0.38,
+      "end": 0.5
+    },
+    {
+      "word": "children",
+      "start": 0.5,
+      "end": 1.0
+    },
+    {
+      "word": "playing",
+      "start": 1.0,
+      "end": 1.36
+    },
+    {
+      "word": "outside",
+      "start": 1.36,
+      "end": 2.01
+    }
+  ],
+  "s1_12": [
+    {
+      "word": "is",
+      "start": 0.22,
+      "end": 0.38
+    },
+    {
+      "word": "the",
+      "start": 0.38,
+      "end": 0.51
+    },
+    {
+      "word": "dog",
+      "start": 0.51,
+      "end": 0.93
+    },
+    {
+      "word": "sleeping",
+      "start": 0.93,
+      "end": 1.46
+    },
+    {
+      "word": "on",
+      "start": 1.46,
+      "end": 1.57
+    },
+    {
+      "word": "the",
+      "start": 1.57,
+      "end": 1.65
+    },
+    {
+      "word": "floor",
+      "start": 1.65,
+      "end": 2.2
+    }
+  ],
+  "s1_13": [
+    {
+      "word": "what",
+      "start": 0.17,
+      "end": 0.4
+    },
+    {
+      "word": "is",
+      "start": 0.4,
+      "end": 0.53
+    },
+    {
+      "word": "the",
+      "start": 0.53,
+      "end": 0.62
+    },
+    {
+      "word": "boy",
+      "start": 0.62,
+      "end": 0.89
+    },
+    {
+      "word": "doing",
+      "start": 0.89,
+      "end": 1.25
+    }
+  ],
+  "s1_14": [
+    {
+      "word": "where",
+      "start": 0.22,
+      "end": 0.59
+    },
+    {
+      "word": "are",
+      "start": 0.59,
+      "end": 0.74
+    },
+    {
+      "word": "the",
+      "start": 0.74,
+      "end": 0.85
+    },
+    {
+      "word": "children",
+      "start": 0.85,
+      "end": 1.28
+    },
+    {
+      "word": "playing",
+      "start": 1.28,
+      "end": 1.71
+    }
+  ],
+  "s1_15": [
+    {
+      "word": "who",
+      "start": 0.25,
+      "end": 0.55
+    },
+    {
+      "word": "is",
+      "start": 0.58,
+      "end": 0.72
+    },
+    {
+      "word": "talking",
+      "start": 0.72,
+      "end": 1.17
+    },
+    {
+      "word": "on",
+      "start": 1.17,
+      "end": 1.27
+    },
+    {
+      "word": "the",
+      "start": 1.27,
+      "end": 1.34
+    },
+    {
+      "word": "phone",
+      "start": 1.34,
+      "end": 1.8
+    }
+  ],
+  "s2_01": [
+    {
+      "word": "the",
+      "start": 0.31,
+      "end": 0.42
+    },
+    {
+      "word": "bag",
+      "start": 0.42,
+      "end": 0.89
+    },
+    {
+      "word": "is",
+      "start": 0.89,
+      "end": 1.1
+    },
+    {
+      "word": "under",
+      "start": 1.15,
+      "end": 1.4
+    },
+    {
+      "word": "the",
+      "start": 1.4,
+      "end": 1.51
+    },
+    {
+      "word": "table",
+      "start": 1.51,
+      "end": 2.04
+    }
+  ],
+  "s2_02": [
+    {
+      "word": "there",
+      "start": 0.24,
+      "end": 0.51
+    },
+    {
+      "word": "are",
+      "start": 0.51,
+      "end": 0.69
+    },
+    {
+      "word": "three",
+      "start": 0.69,
+      "end": 1.06
+    },
+    {
+      "word": "books",
+      "start": 1.06,
+      "end": 1.47
+    },
+    {
+      "word": "on",
+      "start": 1.52,
+      "end": 1.68
+    },
+    {
+      "word": "the",
+      "start": 1.68,
+      "end": 1.77
+    },
+    {
+      "word": "desk",
+      "start": 1.77,
+      "end": 2.3
+    }
+  ],
+  "s2_03": [
+    {
+      "word": "a",
+      "start": 0.29,
+      "end": 0.35
+    },
+    {
+      "word": "bicycle",
+      "start": 0.35,
+      "end": 0.99
+    },
+    {
+      "word": "is",
+      "start": 1.04,
+      "end": 1.14
+    },
+    {
+      "word": "standing",
+      "start": 1.14,
+      "end": 1.6
+    },
+    {
+      "word": "near",
+      "start": 1.6,
+      "end": 1.8
+    },
+    {
+      "word": "the",
+      "start": 1.8,
+      "end": 1.91
+    },
+    {
+      "word": "wall",
+      "start": 1.91,
+      "end": 2.25
+    }
+  ],
+  "s2_04": [
+    {
+      "word": "the",
+      "start": 0.08,
+      "end": 0.2
+    },
+    {
+      "word": "woman",
+      "start": 0.2,
+      "end": 0.62
+    },
+    {
+      "word": "is",
+      "start": 0.62,
+      "end": 0.85
+    },
+    {
+      "word": "sitting",
+      "start": 0.85,
+      "end": 1.32
+    },
+    {
+      "word": "beside",
+      "start": 1.32,
+      "end": 1.82
+    },
+    {
+      "word": "the",
+      "start": 1.82,
+      "end": 1.91
+    },
+    {
+      "word": "window",
+      "start": 1.91,
+      "end": 2.44
+    }
+  ],
+  "s2_05": [
+    {
+      "word": "there",
+      "start": 0.05,
+      "end": 0.4
+    },
+    {
+      "word": "is",
+      "start": 0.4,
+      "end": 0.59
+    },
+    {
+      "word": "a",
+      "start": 0.59,
+      "end": 0.66
+    },
+    {
+      "word": "clock",
+      "start": 0.66,
+      "end": 1.19
+    },
+    {
+      "word": "above",
+      "start": 1.23,
+      "end": 1.55
+    },
+    {
+      "word": "the",
+      "start": 1.55,
+      "end": 1.67
+    },
+    {
+      "word": "door",
+      "start": 1.67,
+      "end": 2.1
+    }
+  ],
+  "s2_06": [
+    {
+      "word": "the",
+      "start": 0.27,
+      "end": 0.37
+    },
+    {
+      "word": "cat",
+      "start": 0.37,
+      "end": 0.91
+    },
+    {
+      "word": "is",
+      "start": 1.13,
+      "end": 1.29
+    },
+    {
+      "word": "hiding",
+      "start": 1.29,
+      "end": 1.82
+    },
+    {
+      "word": "behind",
+      "start": 1.82,
+      "end": 2.39
+    },
+    {
+      "word": "the",
+      "start": 2.39,
+      "end": 2.47
+    },
+    {
+      "word": "chair",
+      "start": 2.47,
+      "end": 2.85
+    }
+  ],
+  "s2_07": [
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.34
+    },
+    {
+      "word": "small",
+      "start": 0.34,
+      "end": 0.71
+    },
+    {
+      "word": "box",
+      "start": 0.71,
+      "end": 1.19
+    },
+    {
+      "word": "is",
+      "start": 1.24,
+      "end": 1.41
+    },
+    {
+      "word": "lying",
+      "start": 1.41,
+      "end": 1.71
+    },
+    {
+      "word": "on",
+      "start": 1.71,
+      "end": 1.82
+    },
+    {
+      "word": "the",
+      "start": 1.82,
+      "end": 1.9
+    },
+    {
+      "word": "floor",
+      "start": 1.9,
+      "end": 2.3
+    }
+  ],
+  "s2_08": [
+    {
+      "word": "two",
+      "start": 0.25,
+      "end": 0.47
+    },
+    {
+      "word": "cups",
+      "start": 0.47,
+      "end": 0.89
+    },
+    {
+      "word": "are",
+      "start": 0.89,
+      "end": 1.06
+    },
+    {
+      "word": "sitting",
+      "start": 1.06,
+      "end": 1.5
+    },
+    {
+      "word": "on",
+      "start": 1.5,
+      "end": 1.66
+    },
+    {
+      "word": "the",
+      "start": 1.66,
+      "end": 1.74
+    },
+    {
+      "word": "table",
+      "start": 1.74,
+      "end": 2.17
+    }
+  ],
+  "s2_09": [
+    {
+      "word": "the",
+      "start": 0.21,
+      "end": 0.35
+    },
+    {
+      "word": "boy",
+      "start": 0.35,
+      "end": 0.66
+    },
+    {
+      "word": "is",
+      "start": 0.66,
+      "end": 0.75
+    },
+    {
+      "word": "standing",
+      "start": 0.75,
+      "end": 1.15
+    },
+    {
+      "word": "next",
+      "start": 1.15,
+      "end": 1.39
+    },
+    {
+      "word": "to",
+      "start": 1.39,
+      "end": 1.5
+    },
+    {
+      "word": "his",
+      "start": 1.5,
+      "end": 1.63
+    },
+    {
+      "word": "father",
+      "start": 1.63,
+      "end": 2.13
+    }
+  ],
+  "s2_10": [
+    {
+      "word": "is",
+      "start": 0.19,
+      "end": 0.39
+    },
+    {
+      "word": "the",
+      "start": 0.39,
+      "end": 0.5
+    },
+    {
+      "word": "bag",
+      "start": 0.5,
+      "end": 0.95
+    },
+    {
+      "word": "under",
+      "start": 1.06,
+      "end": 1.33
+    },
+    {
+      "word": "the",
+      "start": 1.33,
+      "end": 1.44
+    },
+    {
+      "word": "table",
+      "start": 1.44,
+      "end": 1.92
+    }
+  ],
+  "s2_11": [
+    {
+      "word": "are",
+      "start": 0.31,
+      "end": 0.46
+    },
+    {
+      "word": "there",
+      "start": 0.46,
+      "end": 0.65
+    },
+    {
+      "word": "two",
+      "start": 0.65,
+      "end": 0.94
+    },
+    {
+      "word": "cups",
+      "start": 0.94,
+      "end": 1.3
+    },
+    {
+      "word": "on",
+      "start": 1.3,
+      "end": 1.42
+    },
+    {
+      "word": "the",
+      "start": 1.42,
+      "end": 1.5
+    },
+    {
+      "word": "table",
+      "start": 1.5,
+      "end": 1.97
+    }
+  ],
+  "s2_12": [
+    {
+      "word": "is",
+      "start": 0.26,
+      "end": 0.46
+    },
+    {
+      "word": "the",
+      "start": 0.46,
+      "end": 0.57
+    },
+    {
+      "word": "cat",
+      "start": 0.57,
+      "end": 0.98
+    },
+    {
+      "word": "hiding",
+      "start": 1.05,
+      "end": 1.5
+    },
+    {
+      "word": "behind",
+      "start": 1.5,
+      "end": 1.93
+    },
+    {
+      "word": "the",
+      "start": 1.93,
+      "end": 2.0
+    },
+    {
+      "word": "chair",
+      "start": 2.0,
+      "end": 2.56
+    }
+  ],
+  "s2_13": [
+    {
+      "word": "where",
+      "start": 0.25,
+      "end": 0.51
+    },
+    {
+      "word": "is",
+      "start": 0.51,
+      "end": 0.72
+    },
+    {
+      "word": "the",
+      "start": 0.72,
+      "end": 0.85
+    },
+    {
+      "word": "bicycle",
+      "start": 0.85,
+      "end": 1.58
+    }
+  ],
+  "s2_14": [
+    {
+      "word": "what",
+      "start": 0.03,
+      "end": 0.25
+    },
+    {
+      "word": "is",
+      "start": 0.25,
+      "end": 0.46
+    },
+    {
+      "word": "above",
+      "start": 0.49,
+      "end": 0.95
+    },
+    {
+      "word": "the",
+      "start": 0.95,
+      "end": 1.05
+    },
+    {
+      "word": "door",
+      "start": 1.05,
+      "end": 1.57
+    }
+  ],
+  "s2_15": [
+    {
+      "word": "who",
+      "start": 0.2,
+      "end": 0.45
+    },
+    {
+      "word": "is",
+      "start": 0.45,
+      "end": 0.57
+    },
+    {
+      "word": "standing",
+      "start": 0.57,
+      "end": 1.09
+    },
+    {
+      "word": "next",
+      "start": 1.09,
+      "end": 1.31
+    },
+    {
+      "word": "to",
+      "start": 1.31,
+      "end": 1.44
+    },
+    {
+      "word": "the",
+      "start": 1.44,
+      "end": 1.56
+    },
+    {
+      "word": "boy",
+      "start": 1.56,
+      "end": 2.01
+    }
+  ],
+  "s3_01": [
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.33
+    },
+    {
+      "word": "woman",
+      "start": 0.33,
+      "end": 0.73
+    },
+    {
+      "word": "is",
+      "start": 0.73,
+      "end": 0.97
+    },
+    {
+      "word": "cooking",
+      "start": 0.97,
+      "end": 1.37
+    },
+    {
+      "word": "dinner",
+      "start": 1.37,
+      "end": 1.75
+    }
+  ],
+  "s3_02": [
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.37
+    },
+    {
+      "word": "children",
+      "start": 0.37,
+      "end": 0.94
+    },
+    {
+      "word": "are",
+      "start": 1.0,
+      "end": 1.12
+    },
+    {
+      "word": "watching",
+      "start": 1.12,
+      "end": 1.56
+    },
+    {
+      "word": "television",
+      "start": 1.56,
+      "end": 2.24
+    }
+  ],
+  "s3_03": [
+    {
+      "word": "a",
+      "start": 0.27,
+      "end": 0.35
+    },
+    {
+      "word": "man",
+      "start": 0.35,
+      "end": 0.83
+    },
+    {
+      "word": "is",
+      "start": 0.83,
+      "end": 1.09
+    },
+    {
+      "word": "washing",
+      "start": 1.09,
+      "end": 1.69
+    },
+    {
+      "word": "the",
+      "start": 1.69,
+      "end": 1.8
+    },
+    {
+      "word": "dishes",
+      "start": 1.8,
+      "end": 2.41
+    }
+  ],
+  "s3_04": [
+    {
+      "word": "the",
+      "start": 0.27,
+      "end": 0.39
+    },
+    {
+      "word": "baby",
+      "start": 0.39,
+      "end": 0.96
+    },
+    {
+      "word": "is",
+      "start": 0.96,
+      "end": 1.05
+    },
+    {
+      "word": "sleeping",
+      "start": 1.05,
+      "end": 1.75
+    },
+    {
+      "word": "in",
+      "start": 1.75,
+      "end": 1.97
+    },
+    {
+      "word": "the",
+      "start": 1.97,
+      "end": 2.05
+    },
+    {
+      "word": "bedroom",
+      "start": 2.05,
+      "end": 2.56
+    }
+  ],
+  "s3_05": [
+    {
+      "word": "someone",
+      "start": 0.2,
+      "end": 0.67
+    },
+    {
+      "word": "is",
+      "start": 0.67,
+      "end": 0.93
+    },
+    {
+      "word": "opening",
+      "start": 0.97,
+      "end": 1.44
+    },
+    {
+      "word": "the",
+      "start": 1.44,
+      "end": 1.53
+    },
+    {
+      "word": "refrigerator",
+      "start": 1.53,
+      "end": 2.44
+    }
+  ],
+  "s3_06": [
+    {
+      "word": "the",
+      "start": 0.19,
+      "end": 0.31
+    },
+    {
+      "word": "girl",
+      "start": 0.31,
+      "end": 0.69
+    },
+    {
+      "word": "is",
+      "start": 0.69,
+      "end": 0.89
+    },
+    {
+      "word": "drawing",
+      "start": 0.89,
+      "end": 1.24
+    },
+    {
+      "word": "a",
+      "start": 1.24,
+      "end": 1.29
+    },
+    {
+      "word": "picture",
+      "start": 1.29,
+      "end": 1.85
+    }
+  ],
+  "s3_07": [
+    {
+      "word": "a",
+      "start": 0.23,
+      "end": 0.33
+    },
+    {
+      "word": "father",
+      "start": 0.33,
+      "end": 0.9
+    },
+    {
+      "word": "is",
+      "start": 0.96,
+      "end": 1.12
+    },
+    {
+      "word": "helping",
+      "start": 1.12,
+      "end": 1.62
+    },
+    {
+      "word": "his",
+      "start": 1.62,
+      "end": 1.83
+    },
+    {
+      "word": "daughter",
+      "start": 1.83,
+      "end": 2.24
+    }
+  ],
+  "s3_08": [
+    {
+      "word": "the",
+      "start": 0.24,
+      "end": 0.39
+    },
+    {
+      "word": "family",
+      "start": 0.39,
+      "end": 0.92
+    },
+    {
+      "word": "is",
+      "start": 0.92,
+      "end": 1.08
+    },
+    {
+      "word": "sitting",
+      "start": 1.08,
+      "end": 1.43
+    },
+    {
+      "word": "around",
+      "start": 1.43,
+      "end": 1.77
+    },
+    {
+      "word": "the",
+      "start": 1.77,
+      "end": 1.85
+    },
+    {
+      "word": "table",
+      "start": 1.85,
+      "end": 2.4
+    }
+  ],
+  "s3_09": [
+    {
+      "word": "the",
+      "start": 0.26,
+      "end": 0.38
+    },
+    {
+      "word": "mother",
+      "start": 0.38,
+      "end": 0.89
+    },
+    {
+      "word": "is",
+      "start": 0.93,
+      "end": 1.11
+    },
+    {
+      "word": "carrying",
+      "start": 1.11,
+      "end": 1.65
+    },
+    {
+      "word": "a",
+      "start": 1.7,
+      "end": 1.77
+    },
+    {
+      "word": "basket",
+      "start": 1.77,
+      "end": 2.44
+    }
+  ],
+  "s3_10": [
+    {
+      "word": "is",
+      "start": 0.23,
+      "end": 0.43
+    },
+    {
+      "word": "the",
+      "start": 0.43,
+      "end": 0.52
+    },
+    {
+      "word": "woman",
+      "start": 0.52,
+      "end": 0.86
+    },
+    {
+      "word": "cooking",
+      "start": 0.93,
+      "end": 1.32
+    },
+    {
+      "word": "dinner",
+      "start": 1.32,
+      "end": 1.74
+    }
+  ],
+  "s3_11": [
+    {
+      "word": "are",
+      "start": 0.33,
+      "end": 0.47
+    },
+    {
+      "word": "the",
+      "start": 0.47,
+      "end": 0.59
+    },
+    {
+      "word": "children",
+      "start": 0.59,
+      "end": 1.09
+    },
+    {
+      "word": "watching",
+      "start": 1.09,
+      "end": 1.43
+    },
+    {
+      "word": "television",
+      "start": 1.43,
+      "end": 2.15
+    }
+  ],
+  "s3_12": [
+    {
+      "word": "is",
+      "start": 0.3,
+      "end": 0.49
+    },
+    {
+      "word": "the",
+      "start": 0.49,
+      "end": 0.6
+    },
+    {
+      "word": "girl",
+      "start": 0.6,
+      "end": 0.95
+    },
+    {
+      "word": "drawing",
+      "start": 0.95,
+      "end": 1.39
+    },
+    {
+      "word": "a",
+      "start": 1.39,
+      "end": 1.45
+    },
+    {
+      "word": "picture",
+      "start": 1.45,
+      "end": 1.99
+    }
+  ],
+  "s3_13": [
+    {
+      "word": "what",
+      "start": 0.19,
+      "end": 0.42
+    },
+    {
+      "word": "is",
+      "start": 0.42,
+      "end": 0.54
+    },
+    {
+      "word": "the",
+      "start": 0.54,
+      "end": 0.64
+    },
+    {
+      "word": "father",
+      "start": 0.64,
+      "end": 1.01
+    },
+    {
+      "word": "doing",
+      "start": 1.01,
+      "end": 1.38
+    }
+  ],
+  "s3_14": [
+    {
+      "word": "where",
+      "start": 0.22,
+      "end": 0.58
+    },
+    {
+      "word": "is",
+      "start": 0.58,
+      "end": 0.73
+    },
+    {
+      "word": "the",
+      "start": 0.73,
+      "end": 0.86
+    },
+    {
+      "word": "baby",
+      "start": 0.86,
+      "end": 1.23
+    },
+    {
+      "word": "sleeping",
+      "start": 1.23,
+      "end": 1.81
+    }
+  ],
+  "s3_15": [
+    {
+      "word": "who",
+      "start": 0.04,
+      "end": 0.35
+    },
+    {
+      "word": "is",
+      "start": 0.35,
+      "end": 0.49
+    },
+    {
+      "word": "carrying",
+      "start": 0.49,
+      "end": 0.84
+    },
+    {
+      "word": "the",
+      "start": 0.84,
+      "end": 0.91
+    },
+    {
+      "word": "basket",
+      "start": 0.91,
+      "end": 1.5
+    }
+  ],
+  "s4_01": [
+    {
+      "word": "a",
+      "start": 0.34,
+      "end": 0.41
+    },
+    {
+      "word": "man",
+      "start": 0.41,
+      "end": 0.86
+    },
+    {
+      "word": "is",
+      "start": 0.86,
+      "end": 1.04
+    },
+    {
+      "word": "walking",
+      "start": 1.04,
+      "end": 1.49
+    },
+    {
+      "word": "across",
+      "start": 1.49,
+      "end": 1.92
+    },
+    {
+      "word": "the",
+      "start": 1.92,
+      "end": 2.02
+    },
+    {
+      "word": "street",
+      "start": 2.02,
+      "end": 2.48
+    }
+  ],
+  "s4_02": [
+    {
+      "word": "the",
+      "start": 0.27,
+      "end": 0.45
+    },
+    {
+      "word": "children",
+      "start": 0.45,
+      "end": 1.03
+    },
+    {
+      "word": "are",
+      "start": 1.03,
+      "end": 1.25
+    },
+    {
+      "word": "running",
+      "start": 1.25,
+      "end": 1.61
+    },
+    {
+      "word": "in",
+      "start": 1.61,
+      "end": 1.71
+    },
+    {
+      "word": "the",
+      "start": 1.71,
+      "end": 1.79
+    },
+    {
+      "word": "park",
+      "start": 1.79,
+      "end": 2.32
+    }
+  ],
+  "s4_03": [
+    {
+      "word": "a",
+      "start": 0.24,
+      "end": 0.33
+    },
+    {
+      "word": "woman",
+      "start": 0.33,
+      "end": 0.77
+    },
+    {
+      "word": "is",
+      "start": 0.77,
+      "end": 1.01
+    },
+    {
+      "word": "waiting",
+      "start": 1.01,
+      "end": 1.36
+    },
+    {
+      "word": "for",
+      "start": 1.36,
+      "end": 1.51
+    },
+    {
+      "word": "the",
+      "start": 1.51,
+      "end": 1.62
+    },
+    {
+      "word": "bus",
+      "start": 1.62,
+      "end": 2.13
+    }
+  ],
+  "s4_04": [
+    {
+      "word": "two",
+      "start": 0.12,
+      "end": 0.45
+    },
+    {
+      "word": "people",
+      "start": 0.45,
+      "end": 1.09
+    },
+    {
+      "word": "are",
+      "start": 1.16,
+      "end": 1.26
+    },
+    {
+      "word": "sitting",
+      "start": 1.26,
+      "end": 1.63
+    },
+    {
+      "word": "on",
+      "start": 1.63,
+      "end": 1.76
+    },
+    {
+      "word": "a",
+      "start": 1.76,
+      "end": 1.82
+    },
+    {
+      "word": "bench",
+      "start": 1.82,
+      "end": 2.29
+    }
+  ],
+  "s4_05": [
+    {
+      "word": "a",
+      "start": 0.2,
+      "end": 0.26
+    },
+    {
+      "word": "boy",
+      "start": 0.26,
+      "end": 0.65
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.84
+    },
+    {
+      "word": "throwing",
+      "start": 0.84,
+      "end": 1.17
+    },
+    {
+      "word": "a",
+      "start": 1.17,
+      "end": 1.23
+    },
+    {
+      "word": "ball",
+      "start": 1.23,
+      "end": 1.57
+    },
+    {
+      "word": "to",
+      "start": 1.57,
+      "end": 1.75
+    },
+    {
+      "word": "his",
+      "start": 1.75,
+      "end": 1.93
+    },
+    {
+      "word": "friend",
+      "start": 1.93,
+      "end": 2.41
+    }
+  ],
+  "s4_06": [
+    {
+      "word": "the",
+      "start": 0.24,
+      "end": 0.32
+    },
+    {
+      "word": "girl",
+      "start": 0.32,
+      "end": 0.76
+    },
+    {
+      "word": "is",
+      "start": 0.76,
+      "end": 0.9
+    },
+    {
+      "word": "holding",
+      "start": 0.9,
+      "end": 1.25
+    },
+    {
+      "word": "a",
+      "start": 1.25,
+      "end": 1.32
+    },
+    {
+      "word": "red",
+      "start": 1.32,
+      "end": 1.69
+    },
+    {
+      "word": "umbrella",
+      "start": 1.76,
+      "end": 2.37
+    }
+  ],
+  "s4_07": [
+    {
+      "word": "a",
+      "start": 0.16,
+      "end": 0.21
+    },
+    {
+      "word": "cyclist",
+      "start": 0.21,
+      "end": 0.84
+    },
+    {
+      "word": "is",
+      "start": 0.89,
+      "end": 1.03
+    },
+    {
+      "word": "riding",
+      "start": 1.03,
+      "end": 1.46
+    },
+    {
+      "word": "along",
+      "start": 1.46,
+      "end": 1.82
+    },
+    {
+      "word": "the",
+      "start": 1.82,
+      "end": 1.92
+    },
+    {
+      "word": "road",
+      "start": 1.92,
+      "end": 2.35
+    }
+  ],
+  "s4_08": [
+    {
+      "word": "several",
+      "start": 0.21,
+      "end": 0.68
+    },
+    {
+      "word": "people",
+      "start": 0.68,
+      "end": 1.06
+    },
+    {
+      "word": "are",
+      "start": 1.06,
+      "end": 1.17
+    },
+    {
+      "word": "crossing",
+      "start": 1.17,
+      "end": 1.62
+    },
+    {
+      "word": "the",
+      "start": 1.62,
+      "end": 1.69
+    },
+    {
+      "word": "bridge",
+      "start": 1.69,
+      "end": 2.21
+    }
+  ],
+  "s4_09": [
+    {
+      "word": "a",
+      "start": 0.36,
+      "end": 0.45
+    },
+    {
+      "word": "small",
+      "start": 0.45,
+      "end": 0.93
+    },
+    {
+      "word": "dog",
+      "start": 0.93,
+      "end": 1.45
+    },
+    {
+      "word": "is",
+      "start": 1.45,
+      "end": 1.65
+    },
+    {
+      "word": "running",
+      "start": 1.65,
+      "end": 2.14
+    },
+    {
+      "word": "toward",
+      "start": 2.14,
+      "end": 2.48
+    },
+    {
+      "word": "its",
+      "start": 2.48,
+      "end": 2.63
+    },
+    {
+      "word": "owner",
+      "start": 2.7,
+      "end": 3.17
+    }
+  ],
+  "s4_10": [
+    {
+      "word": "is",
+      "start": 0.28,
+      "end": 0.42
+    },
+    {
+      "word": "the",
+      "start": 0.42,
+      "end": 0.51
+    },
+    {
+      "word": "woman",
+      "start": 0.51,
+      "end": 0.89
+    },
+    {
+      "word": "waiting",
+      "start": 0.89,
+      "end": 1.22
+    },
+    {
+      "word": "for",
+      "start": 1.22,
+      "end": 1.36
+    },
+    {
+      "word": "the",
+      "start": 1.36,
+      "end": 1.45
+    },
+    {
+      "word": "bus",
+      "start": 1.45,
+      "end": 1.94
+    }
+  ],
+  "s4_11": [
+    {
+      "word": "are",
+      "start": 0.3,
+      "end": 0.42
+    },
+    {
+      "word": "two",
+      "start": 0.42,
+      "end": 0.7
+    },
+    {
+      "word": "people",
+      "start": 0.7,
+      "end": 1.09
+    },
+    {
+      "word": "sitting",
+      "start": 1.09,
+      "end": 1.47
+    },
+    {
+      "word": "on",
+      "start": 1.47,
+      "end": 1.59
+    },
+    {
+      "word": "the",
+      "start": 1.59,
+      "end": 1.67
+    },
+    {
+      "word": "bench",
+      "start": 1.67,
+      "end": 2.12
+    }
+  ],
+  "s4_12": [
+    {
+      "word": "is",
+      "start": 0.17,
+      "end": 0.38
+    },
+    {
+      "word": "the",
+      "start": 0.38,
+      "end": 0.5
+    },
+    {
+      "word": "girl",
+      "start": 0.5,
+      "end": 0.83
+    },
+    {
+      "word": "holding",
+      "start": 0.83,
+      "end": 1.22
+    },
+    {
+      "word": "an",
+      "start": 1.22,
+      "end": 1.32
+    },
+    {
+      "word": "umbrella",
+      "start": 1.32,
+      "end": 1.98
+    }
+  ],
+  "s4_13": [
+    {
+      "word": "where",
+      "start": 0.22,
+      "end": 0.55
+    },
+    {
+      "word": "are",
+      "start": 0.55,
+      "end": 0.64
+    },
+    {
+      "word": "the",
+      "start": 0.64,
+      "end": 0.74
+    },
+    {
+      "word": "children",
+      "start": 0.74,
+      "end": 1.16
+    },
+    {
+      "word": "running",
+      "start": 1.16,
+      "end": 1.58
+    }
+  ],
+  "s4_14": [
+    {
+      "word": "what",
+      "start": 0.11,
+      "end": 0.32
+    },
+    {
+      "word": "is",
+      "start": 0.32,
+      "end": 0.49
+    },
+    {
+      "word": "the",
+      "start": 0.49,
+      "end": 0.59
+    },
+    {
+      "word": "boy",
+      "start": 0.59,
+      "end": 0.85
+    },
+    {
+      "word": "throwing",
+      "start": 0.85,
+      "end": 1.46
+    }
+  ],
+  "s4_15": [
+    {
+      "word": "who",
+      "start": 0.22,
+      "end": 0.47
+    },
+    {
+      "word": "is",
+      "start": 0.47,
+      "end": 0.63
+    },
+    {
+      "word": "waiting",
+      "start": 0.63,
+      "end": 1.04
+    },
+    {
+      "word": "for",
+      "start": 1.04,
+      "end": 1.21
+    },
+    {
+      "word": "the",
+      "start": 1.21,
+      "end": 1.32
+    },
+    {
+      "word": "bus",
+      "start": 1.32,
+      "end": 1.95
+    }
+  ],
+  "s5_01": [
+    {
+      "word": "the",
+      "start": 0.25,
+      "end": 0.36
+    },
+    {
+      "word": "students",
+      "start": 0.36,
+      "end": 0.95
+    },
+    {
+      "word": "are",
+      "start": 1.0,
+      "end": 1.16
+    },
+    {
+      "word": "listening",
+      "start": 1.16,
+      "end": 1.67
+    },
+    {
+      "word": "to",
+      "start": 1.67,
+      "end": 1.78
+    },
+    {
+      "word": "the",
+      "start": 1.78,
+      "end": 1.88
+    },
+    {
+      "word": "teacher",
+      "start": 1.88,
+      "end": 2.42
+    }
+  ],
+  "s5_02": [
+    {
+      "word": "a",
+      "start": 0.2,
+      "end": 0.26
+    },
+    {
+      "word": "woman",
+      "start": 0.26,
+      "end": 0.63
+    },
+    {
+      "word": "is",
+      "start": 0.63,
+      "end": 0.79
+    },
+    {
+      "word": "writing",
+      "start": 0.79,
+      "end": 1.25
+    },
+    {
+      "word": "on",
+      "start": 1.25,
+      "end": 1.42
+    },
+    {
+      "word": "the",
+      "start": 1.42,
+      "end": 1.49
+    },
+    {
+      "word": "board",
+      "start": 1.49,
+      "end": 1.88
+    }
+  ],
+  "s5_03": [
+    {
+      "word": "two",
+      "start": 0.21,
+      "end": 0.41
+    },
+    {
+      "word": "students",
+      "start": 0.41,
+      "end": 0.92
+    },
+    {
+      "word": "are",
+      "start": 0.92,
+      "end": 1.05
+    },
+    {
+      "word": "studying",
+      "start": 1.05,
+      "end": 1.53
+    },
+    {
+      "word": "together",
+      "start": 1.53,
+      "end": 2.03
+    }
+  ],
+  "s5_04": [
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.41
+    },
+    {
+      "word": "man",
+      "start": 0.41,
+      "end": 0.74
+    },
+    {
+      "word": "is",
+      "start": 0.74,
+      "end": 0.9
+    },
+    {
+      "word": "working",
+      "start": 0.9,
+      "end": 1.34
+    },
+    {
+      "word": "at",
+      "start": 1.34,
+      "end": 1.43
+    },
+    {
+      "word": "his",
+      "start": 1.43,
+      "end": 1.6
+    },
+    {
+      "word": "desk",
+      "start": 1.6,
+      "end": 2.07
+    }
+  ],
+  "s5_05": [
+    {
+      "word": "a",
+      "start": 0.27,
+      "end": 0.37
+    },
+    {
+      "word": "girl",
+      "start": 0.37,
+      "end": 0.75
+    },
+    {
+      "word": "is",
+      "start": 0.75,
+      "end": 0.96
+    },
+    {
+      "word": "carrying",
+      "start": 0.96,
+      "end": 1.44
+    },
+    {
+      "word": "several",
+      "start": 1.44,
+      "end": 2.0
+    },
+    {
+      "word": "books",
+      "start": 2.0,
+      "end": 2.58
+    }
+  ],
+  "s5_06": [
+    {
+      "word": "the",
+      "start": 0.24,
+      "end": 0.33
+    },
+    {
+      "word": "teacher",
+      "start": 0.33,
+      "end": 0.79
+    },
+    {
+      "word": "is",
+      "start": 0.79,
+      "end": 0.97
+    },
+    {
+      "word": "standing",
+      "start": 0.97,
+      "end": 1.46
+    },
+    {
+      "word": "near",
+      "start": 1.46,
+      "end": 1.63
+    },
+    {
+      "word": "the",
+      "start": 1.63,
+      "end": 1.75
+    },
+    {
+      "word": "window",
+      "start": 1.75,
+      "end": 2.25
+    }
+  ],
+  "s5_07": [
+    {
+      "word": "a",
+      "start": 0.29,
+      "end": 0.37
+    },
+    {
+      "word": "student",
+      "start": 0.37,
+      "end": 1.07
+    },
+    {
+      "word": "is",
+      "start": 1.19,
+      "end": 1.34
+    },
+    {
+      "word": "asking",
+      "start": 1.34,
+      "end": 1.81
+    },
+    {
+      "word": "a",
+      "start": 1.81,
+      "end": 1.88
+    },
+    {
+      "word": "question",
+      "start": 1.88,
+      "end": 2.48
+    }
+  ],
+  "s5_08": [
+    {
+      "word": "some",
+      "start": 0.24,
+      "end": 0.52
+    },
+    {
+      "word": "people",
+      "start": 0.52,
+      "end": 0.87
+    },
+    {
+      "word": "are",
+      "start": 0.87,
+      "end": 0.96
+    },
+    {
+      "word": "having",
+      "start": 0.96,
+      "end": 1.3
+    },
+    {
+      "word": "a",
+      "start": 1.3,
+      "end": 1.35
+    },
+    {
+      "word": "meeting",
+      "start": 1.35,
+      "end": 1.8
+    }
+  ],
+  "s5_09": [
+    {
+      "word": "the",
+      "start": 0.27,
+      "end": 0.36
+    },
+    {
+      "word": "boy",
+      "start": 0.36,
+      "end": 0.66
+    },
+    {
+      "word": "is",
+      "start": 0.66,
+      "end": 0.87
+    },
+    {
+      "word": "looking",
+      "start": 0.87,
+      "end": 1.24
+    },
+    {
+      "word": "at",
+      "start": 1.24,
+      "end": 1.34
+    },
+    {
+      "word": "his",
+      "start": 1.34,
+      "end": 1.55
+    },
+    {
+      "word": "computer",
+      "start": 1.55,
+      "end": 2.17
+    }
+  ],
+  "s5_10": [
+    {
+      "word": "are",
+      "start": 0.23,
+      "end": 0.35
+    },
+    {
+      "word": "the",
+      "start": 0.35,
+      "end": 0.44
+    },
+    {
+      "word": "students",
+      "start": 0.44,
+      "end": 1.04
+    },
+    {
+      "word": "listening",
+      "start": 1.04,
+      "end": 1.48
+    },
+    {
+      "word": "to",
+      "start": 1.48,
+      "end": 1.59
+    },
+    {
+      "word": "the",
+      "start": 1.59,
+      "end": 1.69
+    },
+    {
+      "word": "teacher",
+      "start": 1.69,
+      "end": 2.21
+    }
+  ],
+  "s5_11": [
+    {
+      "word": "is",
+      "start": 0.3,
+      "end": 0.5
+    },
+    {
+      "word": "the",
+      "start": 0.5,
+      "end": 0.6
+    },
+    {
+      "word": "woman",
+      "start": 0.6,
+      "end": 1.06
+    },
+    {
+      "word": "writing",
+      "start": 1.06,
+      "end": 1.46
+    },
+    {
+      "word": "on",
+      "start": 1.46,
+      "end": 1.61
+    },
+    {
+      "word": "the",
+      "start": 1.61,
+      "end": 1.69
+    },
+    {
+      "word": "board",
+      "start": 1.69,
+      "end": 2.12
+    }
+  ],
+  "s5_12": [
+    {
+      "word": "are",
+      "start": 0.26,
+      "end": 0.39
+    },
+    {
+      "word": "the",
+      "start": 0.39,
+      "end": 0.49
+    },
+    {
+      "word": "people",
+      "start": 0.49,
+      "end": 0.8
+    },
+    {
+      "word": "having",
+      "start": 0.8,
+      "end": 1.07
+    },
+    {
+      "word": "a",
+      "start": 1.07,
+      "end": 1.12
+    },
+    {
+      "word": "meeting",
+      "start": 1.12,
+      "end": 1.56
+    }
+  ],
+  "s5_13": [
+    {
+      "word": "what",
+      "start": 0.23,
+      "end": 0.46
+    },
+    {
+      "word": "is",
+      "start": 0.46,
+      "end": 0.62
+    },
+    {
+      "word": "the",
+      "start": 0.62,
+      "end": 0.75
+    },
+    {
+      "word": "student",
+      "start": 0.75,
+      "end": 1.24
+    },
+    {
+      "word": "carrying",
+      "start": 1.24,
+      "end": 1.81
+    }
+  ],
+  "s5_14": [
+    {
+      "word": "where",
+      "start": 0.21,
+      "end": 0.5
+    },
+    {
+      "word": "is",
+      "start": 0.5,
+      "end": 0.64
+    },
+    {
+      "word": "the",
+      "start": 0.64,
+      "end": 0.75
+    },
+    {
+      "word": "teacher",
+      "start": 0.75,
+      "end": 1.11
+    },
+    {
+      "word": "standing",
+      "start": 1.11,
+      "end": 1.77
+    }
+  ],
+  "s5_15": [
+    {
+      "word": "who",
+      "start": 0.22,
+      "end": 0.71
+    },
+    {
+      "word": "is",
+      "start": 0.74,
+      "end": 0.89
+    },
+    {
+      "word": "asking",
+      "start": 0.89,
+      "end": 1.32
+    },
+    {
+      "word": "a",
+      "start": 1.32,
+      "end": 1.38
+    },
+    {
+      "word": "question",
+      "start": 1.38,
+      "end": 1.99
+    }
+  ],
+  "s6_01": [
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.33
+    },
+    {
+      "word": "woman",
+      "start": 0.33,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.81
+    },
+    {
+      "word": "buying",
+      "start": 0.81,
+      "end": 1.16
+    },
+    {
+      "word": "some",
+      "start": 1.16,
+      "end": 1.37
+    },
+    {
+      "word": "vegetables",
+      "start": 1.37,
+      "end": 2.09
+    }
+  ],
+  "s6_02": [
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.43
+    },
+    {
+      "word": "waiter",
+      "start": 0.43,
+      "end": 1.01
+    },
+    {
+      "word": "is",
+      "start": 1.05,
+      "end": 1.2
+    },
+    {
+      "word": "carrying",
+      "start": 1.24,
+      "end": 1.89
+    },
+    {
+      "word": "two",
+      "start": 1.92,
+      "end": 2.17
+    },
+    {
+      "word": "plates",
+      "start": 2.17,
+      "end": 2.78
+    }
+  ],
+  "s6_03": [
+    {
+      "word": "a",
+      "start": 0.21,
+      "end": 0.29
+    },
+    {
+      "word": "man",
+      "start": 0.29,
+      "end": 0.68
+    },
+    {
+      "word": "is",
+      "start": 0.68,
+      "end": 0.9
+    },
+    {
+      "word": "looking",
+      "start": 0.9,
+      "end": 1.27
+    },
+    {
+      "word": "at",
+      "start": 1.27,
+      "end": 1.42
+    },
+    {
+      "word": "the",
+      "start": 1.42,
+      "end": 1.5
+    },
+    {
+      "word": "menu",
+      "start": 1.5,
+      "end": 2.01
+    }
+  ],
+  "s6_04": [
+    {
+      "word": "two",
+      "start": 0.27,
+      "end": 0.44
+    },
+    {
+      "word": "friends",
+      "start": 0.44,
+      "end": 0.84
+    },
+    {
+      "word": "are",
+      "start": 0.84,
+      "end": 0.96
+    },
+    {
+      "word": "eating",
+      "start": 0.99,
+      "end": 1.23
+    },
+    {
+      "word": "lunch",
+      "start": 1.23,
+      "end": 1.54
+    },
+    {
+      "word": "together",
+      "start": 1.54,
+      "end": 2.02
+    }
+  ],
+  "s6_05": [
+    {
+      "word": "the",
+      "start": 0.31,
+      "end": 0.45
+    },
+    {
+      "word": "customer",
+      "start": 0.45,
+      "end": 1.13
+    },
+    {
+      "word": "is",
+      "start": 1.21,
+      "end": 1.36
+    },
+    {
+      "word": "paying",
+      "start": 1.36,
+      "end": 1.74
+    },
+    {
+      "word": "at",
+      "start": 1.74,
+      "end": 1.84
+    },
+    {
+      "word": "the",
+      "start": 1.84,
+      "end": 1.92
+    },
+    {
+      "word": "counter",
+      "start": 1.92,
+      "end": 2.37
+    }
+  ],
+  "s6_06": [
+    {
+      "word": "a",
+      "start": 0.33,
+      "end": 0.4
+    },
+    {
+      "word": "girl",
+      "start": 0.4,
+      "end": 0.73
+    },
+    {
+      "word": "is",
+      "start": 0.73,
+      "end": 0.89
+    },
+    {
+      "word": "choosing",
+      "start": 0.89,
+      "end": 1.3
+    },
+    {
+      "word": "a",
+      "start": 1.3,
+      "end": 1.36
+    },
+    {
+      "word": "birthday",
+      "start": 1.36,
+      "end": 1.8
+    },
+    {
+      "word": "present",
+      "start": 1.8,
+      "end": 2.4
+    }
+  ],
+  "s6_07": [
+    {
+      "word": "several",
+      "start": 0.15,
+      "end": 0.59
+    },
+    {
+      "word": "people",
+      "start": 0.59,
+      "end": 1.04
+    },
+    {
+      "word": "are",
+      "start": 1.07,
+      "end": 1.2
+    },
+    {
+      "word": "standing",
+      "start": 1.2,
+      "end": 1.69
+    },
+    {
+      "word": "in",
+      "start": 1.69,
+      "end": 1.82
+    },
+    {
+      "word": "line",
+      "start": 1.82,
+      "end": 2.15
+    }
+  ],
+  "s6_08": [
+    {
+      "word": "a",
+      "start": 0.27,
+      "end": 0.33
+    },
+    {
+      "word": "woman",
+      "start": 0.33,
+      "end": 0.71
+    },
+    {
+      "word": "is",
+      "start": 0.71,
+      "end": 0.85
+    },
+    {
+      "word": "putting",
+      "start": 0.85,
+      "end": 1.2
+    },
+    {
+      "word": "fruit",
+      "start": 1.2,
+      "end": 1.78
+    },
+    {
+      "word": "into",
+      "start": 1.78,
+      "end": 2.18
+    },
+    {
+      "word": "a",
+      "start": 2.18,
+      "end": 2.24
+    },
+    {
+      "word": "bag",
+      "start": 2.24,
+      "end": 2.72
+    }
+  ],
+  "s6_09": [
+    {
+      "word": "the",
+      "start": 0.26,
+      "end": 0.36
+    },
+    {
+      "word": "family",
+      "start": 0.36,
+      "end": 0.83
+    },
+    {
+      "word": "is",
+      "start": 0.83,
+      "end": 0.94
+    },
+    {
+      "word": "having",
+      "start": 0.94,
+      "end": 1.27
+    },
+    {
+      "word": "dinner",
+      "start": 1.27,
+      "end": 1.64
+    },
+    {
+      "word": "at",
+      "start": 1.64,
+      "end": 1.74
+    },
+    {
+      "word": "a",
+      "start": 1.74,
+      "end": 1.8
+    },
+    {
+      "word": "restaurant",
+      "start": 1.8,
+      "end": 2.47
+    }
+  ],
+  "s6_10": [
+    {
+      "word": "is",
+      "start": 0.18,
+      "end": 0.34
+    },
+    {
+      "word": "the",
+      "start": 0.34,
+      "end": 0.43
+    },
+    {
+      "word": "man",
+      "start": 0.43,
+      "end": 0.79
+    },
+    {
+      "word": "looking",
+      "start": 0.79,
+      "end": 1.24
+    },
+    {
+      "word": "at",
+      "start": 1.24,
+      "end": 1.36
+    },
+    {
+      "word": "the",
+      "start": 1.36,
+      "end": 1.44
+    },
+    {
+      "word": "menu",
+      "start": 1.44,
+      "end": 1.91
+    }
+  ],
+  "s6_11": [
+    {
+      "word": "are",
+      "start": 0.25,
+      "end": 0.37
+    },
+    {
+      "word": "the",
+      "start": 0.37,
+      "end": 0.47
+    },
+    {
+      "word": "friends",
+      "start": 0.47,
+      "end": 0.88
+    },
+    {
+      "word": "eating",
+      "start": 0.92,
+      "end": 1.26
+    },
+    {
+      "word": "lunch",
+      "start": 1.26,
+      "end": 1.55
+    },
+    {
+      "word": "together",
+      "start": 1.55,
+      "end": 2.01
+    }
+  ],
+  "s6_12": [
+    {
+      "word": "is",
+      "start": 0.23,
+      "end": 0.36
+    },
+    {
+      "word": "the",
+      "start": 0.36,
+      "end": 0.45
+    },
+    {
+      "word": "customer",
+      "start": 0.45,
+      "end": 0.87
+    },
+    {
+      "word": "paying",
+      "start": 0.87,
+      "end": 1.22
+    },
+    {
+      "word": "at",
+      "start": 1.22,
+      "end": 1.3
+    },
+    {
+      "word": "the",
+      "start": 1.3,
+      "end": 1.37
+    },
+    {
+      "word": "counter",
+      "start": 1.37,
+      "end": 1.88
+    }
+  ],
+  "s6_13": [
+    {
+      "word": "what",
+      "start": 0.26,
+      "end": 0.53
+    },
+    {
+      "word": "is",
+      "start": 0.53,
+      "end": 0.71
+    },
+    {
+      "word": "the",
+      "start": 0.71,
+      "end": 0.83
+    },
+    {
+      "word": "woman",
+      "start": 0.83,
+      "end": 1.27
+    },
+    {
+      "word": "buying",
+      "start": 1.27,
+      "end": 1.78
+    }
+  ],
+  "s6_14": [
+    {
+      "word": "where",
+      "start": 0.32,
+      "end": 0.66
+    },
+    {
+      "word": "are",
+      "start": 0.66,
+      "end": 0.81
+    },
+    {
+      "word": "the",
+      "start": 0.81,
+      "end": 0.91
+    },
+    {
+      "word": "people",
+      "start": 0.91,
+      "end": 1.26
+    },
+    {
+      "word": "standing",
+      "start": 1.26,
+      "end": 1.91
+    }
+  ],
+  "s6_15": [
+    {
+      "word": "who",
+      "start": 0.23,
+      "end": 0.61
+    },
+    {
+      "word": "is",
+      "start": 0.61,
+      "end": 0.81
+    },
+    {
+      "word": "carrying",
+      "start": 0.81,
+      "end": 1.31
+    },
+    {
+      "word": "the",
+      "start": 1.31,
+      "end": 1.4
+    },
+    {
+      "word": "plates",
+      "start": 1.4,
+      "end": 1.97
+    }
+  ],
+  "s7_01": [
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.31
+    },
+    {
+      "word": "young",
+      "start": 0.31,
+      "end": 0.63
+    },
+    {
+      "word": "woman",
+      "start": 0.63,
+      "end": 1.0
+    },
+    {
+      "word": "is",
+      "start": 1.0,
+      "end": 1.24
+    },
+    {
+      "word": "sitting",
+      "start": 1.24,
+      "end": 1.58
+    },
+    {
+      "word": "by",
+      "start": 1.58,
+      "end": 1.71
+    },
+    {
+      "word": "the",
+      "start": 1.71,
+      "end": 1.82
+    },
+    {
+      "word": "window",
+      "start": 1.82,
+      "end": 2.27
+    }
+  ],
+  "s7_02": [
+    {
+      "word": "the",
+      "start": 0.26,
+      "end": 0.43
+    },
+    {
+      "word": "boy",
+      "start": 0.43,
+      "end": 0.7
+    },
+    {
+      "word": "is",
+      "start": 0.7,
+      "end": 0.94
+    },
+    {
+      "word": "playing",
+      "start": 0.94,
+      "end": 1.49
+    },
+    {
+      "word": "while",
+      "start": 1.58,
+      "end": 1.78
+    },
+    {
+      "word": "his",
+      "start": 1.78,
+      "end": 2.0
+    },
+    {
+      "word": "mother",
+      "start": 2.0,
+      "end": 2.37
+    },
+    {
+      "word": "is",
+      "start": 2.37,
+      "end": 2.55
+    },
+    {
+      "word": "cooking",
+      "start": 2.55,
+      "end": 3.01
+    }
+  ],
+  "s7_03": [
+    {
+      "word": "two",
+      "start": 0.26,
+      "end": 0.47
+    },
+    {
+      "word": "people",
+      "start": 0.47,
+      "end": 0.95
+    },
+    {
+      "word": "are",
+      "start": 0.95,
+      "end": 1.08
+    },
+    {
+      "word": "walking",
+      "start": 1.08,
+      "end": 1.5
+    },
+    {
+      "word": "along",
+      "start": 1.5,
+      "end": 1.82
+    },
+    {
+      "word": "a",
+      "start": 1.82,
+      "end": 1.88
+    },
+    {
+      "word": "quiet",
+      "start": 1.88,
+      "end": 2.43
+    },
+    {
+      "word": "street",
+      "start": 2.43,
+      "end": 2.91
+    }
+  ],
+  "s7_04": [
+    {
+      "word": "a",
+      "start": 0.31,
+      "end": 0.39
+    },
+    {
+      "word": "man",
+      "start": 0.39,
+      "end": 0.83
+    },
+    {
+      "word": "is",
+      "start": 0.83,
+      "end": 1.1
+    },
+    {
+      "word": "reading",
+      "start": 1.1,
+      "end": 1.49
+    },
+    {
+      "word": "a",
+      "start": 1.49,
+      "end": 1.55
+    },
+    {
+      "word": "newspaper",
+      "start": 1.55,
+      "end": 2.34
+    },
+    {
+      "word": "in",
+      "start": 2.34,
+      "end": 2.53
+    },
+    {
+      "word": "the",
+      "start": 2.53,
+      "end": 2.62
+    },
+    {
+      "word": "park",
+      "start": 2.62,
+      "end": 3.1
+    }
+  ],
+  "s7_05": [
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.36
+    },
+    {
+      "word": "girl",
+      "start": 0.36,
+      "end": 0.81
+    },
+    {
+      "word": "is",
+      "start": 0.81,
+      "end": 0.96
+    },
+    {
+      "word": "carrying",
+      "start": 0.96,
+      "end": 1.34
+    },
+    {
+      "word": "a",
+      "start": 1.34,
+      "end": 1.38
+    },
+    {
+      "word": "bag",
+      "start": 1.38,
+      "end": 1.87
+    },
+    {
+      "word": "in",
+      "start": 1.87,
+      "end": 1.99
+    },
+    {
+      "word": "her",
+      "start": 1.99,
+      "end": 2.13
+    },
+    {
+      "word": "left",
+      "start": 2.13,
+      "end": 2.43
+    },
+    {
+      "word": "hand",
+      "start": 2.43,
+      "end": 2.89
+    }
+  ],
+  "s7_06": [
+    {
+      "word": "three",
+      "start": 0.22,
+      "end": 0.47
+    },
+    {
+      "word": "children",
+      "start": 0.47,
+      "end": 1.06
+    },
+    {
+      "word": "are",
+      "start": 1.11,
+      "end": 1.24
+    },
+    {
+      "word": "playing",
+      "start": 1.24,
+      "end": 1.67
+    },
+    {
+      "word": "near",
+      "start": 1.67,
+      "end": 1.88
+    },
+    {
+      "word": "a",
+      "start": 1.88,
+      "end": 1.97
+    },
+    {
+      "word": "large",
+      "start": 1.97,
+      "end": 2.47
+    },
+    {
+      "word": "tree",
+      "start": 2.47,
+      "end": 2.89
+    }
+  ],
+  "s7_07": [
+    {
+      "word": "a",
+      "start": 0.28,
+      "end": 0.35
+    },
+    {
+      "word": "woman",
+      "start": 0.35,
+      "end": 0.73
+    },
+    {
+      "word": "is",
+      "start": 0.73,
+      "end": 0.86
+    },
+    {
+      "word": "standing",
+      "start": 0.86,
+      "end": 1.29
+    },
+    {
+      "word": "outside",
+      "start": 1.29,
+      "end": 1.76
+    },
+    {
+      "word": "the",
+      "start": 1.76,
+      "end": 1.84
+    },
+    {
+      "word": "station",
+      "start": 1.84,
+      "end": 2.43
+    }
+  ],
+  "s7_08": [
+    {
+      "word": "the",
+      "start": 0.22,
+      "end": 0.37
+    },
+    {
+      "word": "students",
+      "start": 0.37,
+      "end": 0.92
+    },
+    {
+      "word": "are",
+      "start": 1.01,
+      "end": 1.17
+    },
+    {
+      "word": "talking",
+      "start": 1.17,
+      "end": 1.71
+    },
+    {
+      "word": "while",
+      "start": 1.71,
+      "end": 2.03
+    },
+    {
+      "word": "they",
+      "start": 2.03,
+      "end": 2.12
+    },
+    {
+      "word": "eat",
+      "start": 2.12,
+      "end": 2.38
+    },
+    {
+      "word": "lunch",
+      "start": 2.38,
+      "end": 2.83
+    }
+  ],
+  "s7_09": [
+    {
+      "word": "a",
+      "start": 0.3,
+      "end": 0.35
+    },
+    {
+      "word": "little",
+      "start": 0.35,
+      "end": 0.63
+    },
+    {
+      "word": "boy",
+      "start": 0.63,
+      "end": 0.97
+    },
+    {
+      "word": "is",
+      "start": 0.97,
+      "end": 1.24
+    },
+    {
+      "word": "looking",
+      "start": 1.24,
+      "end": 1.65
+    },
+    {
+      "word": "at",
+      "start": 1.65,
+      "end": 1.83
+    },
+    {
+      "word": "the",
+      "start": 1.83,
+      "end": 2.1
+    },
+    {
+      "word": "animals",
+      "start": 2.1,
+      "end": 2.77
+    }
+  ],
+  "s7_10": [
+    {
+      "word": "is",
+      "start": 0.22,
+      "end": 0.38
+    },
+    {
+      "word": "the",
+      "start": 0.38,
+      "end": 0.47
+    },
+    {
+      "word": "woman",
+      "start": 0.47,
+      "end": 0.8
+    },
+    {
+      "word": "sitting",
+      "start": 0.8,
+      "end": 1.2
+    },
+    {
+      "word": "by",
+      "start": 1.2,
+      "end": 1.34
+    },
+    {
+      "word": "the",
+      "start": 1.34,
+      "end": 1.43
+    },
+    {
+      "word": "window",
+      "start": 1.43,
+      "end": 1.89
+    }
+  ],
+  "s7_11": [
+    {
+      "word": "are",
+      "start": 0.24,
+      "end": 0.39
+    },
+    {
+      "word": "the",
+      "start": 0.39,
+      "end": 0.5
+    },
+    {
+      "word": "children",
+      "start": 0.5,
+      "end": 1.01
+    },
+    {
+      "word": "playing",
+      "start": 1.01,
+      "end": 1.4
+    },
+    {
+      "word": "near",
+      "start": 1.4,
+      "end": 1.6
+    },
+    {
+      "word": "a",
+      "start": 1.6,
+      "end": 1.65
+    },
+    {
+      "word": "tree",
+      "start": 1.65,
+      "end": 2.15
+    }
+  ],
+  "s7_12": [
+    {
+      "word": "is",
+      "start": 0.27,
+      "end": 0.43
+    },
+    {
+      "word": "the",
+      "start": 0.43,
+      "end": 0.53
+    },
+    {
+      "word": "man",
+      "start": 0.53,
+      "end": 0.82
+    },
+    {
+      "word": "reading",
+      "start": 0.82,
+      "end": 1.12
+    },
+    {
+      "word": "a",
+      "start": 1.12,
+      "end": 1.16
+    },
+    {
+      "word": "newspaper",
+      "start": 1.16,
+      "end": 1.77
+    }
+  ],
+  "s7_13": [
+    {
+      "word": "what",
+      "start": 0.2,
+      "end": 0.39
+    },
+    {
+      "word": "is",
+      "start": 0.39,
+      "end": 0.55
+    },
+    {
+      "word": "the",
+      "start": 0.55,
+      "end": 0.64
+    },
+    {
+      "word": "man",
+      "start": 0.64,
+      "end": 0.95
+    },
+    {
+      "word": "reading",
+      "start": 0.95,
+      "end": 1.44
+    }
+  ],
+  "s7_14": [
+    {
+      "word": "where",
+      "start": 0.3,
+      "end": 0.57
+    },
+    {
+      "word": "is",
+      "start": 0.57,
+      "end": 0.68
+    },
+    {
+      "word": "the",
+      "start": 0.68,
+      "end": 0.8
+    },
+    {
+      "word": "woman",
+      "start": 0.8,
+      "end": 1.1
+    },
+    {
+      "word": "standing",
+      "start": 1.1,
+      "end": 1.68
+    }
+  ],
+  "s7_15": [
+    {
+      "word": "who",
+      "start": 0.19,
+      "end": 0.52
+    },
+    {
+      "word": "is",
+      "start": 0.52,
+      "end": 0.69
+    },
+    {
+      "word": "playing",
+      "start": 0.69,
+      "end": 1.3
+    },
+    {
+      "word": "near",
+      "start": 1.3,
+      "end": 1.51
+    },
+    {
+      "word": "the",
+      "start": 1.51,
+      "end": 1.64
+    },
+    {
+      "word": "tree",
+      "start": 1.64,
+      "end": 2.29
+    }
+  ],
+  "s8_01": [
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.33
+    },
+    {
+      "word": "man",
+      "start": 0.33,
+      "end": 0.76
+    },
+    {
+      "word": "is",
+      "start": 0.76,
+      "end": 0.98
+    },
+    {
+      "word": "sitting",
+      "start": 0.98,
+      "end": 1.33
+    },
+    {
+      "word": "at",
+      "start": 1.33,
+      "end": 1.48
+    },
+    {
+      "word": "a",
+      "start": 1.48,
+      "end": 1.54
+    },
+    {
+      "word": "table",
+      "start": 1.54,
+      "end": 1.98
+    },
+    {
+      "word": "in",
+      "start": 1.98,
+      "end": 2.14
+    },
+    {
+      "word": "a",
+      "start": 2.14,
+      "end": 2.2
+    },
+    {
+      "word": "café",
+      "start": 2.2,
+      "end": 2.78
+    }
+  ],
+  "s8_02": [
+    {
+      "word": "two",
+      "start": 0.27,
+      "end": 0.43
+    },
+    {
+      "word": "children",
+      "start": 0.43,
+      "end": 0.89
+    },
+    {
+      "word": "are",
+      "start": 0.92,
+      "end": 1.06
+    },
+    {
+      "word": "walking",
+      "start": 1.06,
+      "end": 1.43
+    },
+    {
+      "word": "home",
+      "start": 1.43,
+      "end": 1.59
+    },
+    {
+      "word": "from",
+      "start": 1.59,
+      "end": 1.75
+    },
+    {
+      "word": "school",
+      "start": 1.75,
+      "end": 2.07
+    }
+  ],
+  "s8_03": [
+    {
+      "word": "a",
+      "start": 0.27,
+      "end": 0.35
+    },
+    {
+      "word": "woman",
+      "start": 0.35,
+      "end": 0.78
+    },
+    {
+      "word": "is",
+      "start": 0.78,
+      "end": 1.01
+    },
+    {
+      "word": "holding",
+      "start": 1.01,
+      "end": 1.42
+    },
+    {
+      "word": "a",
+      "start": 1.42,
+      "end": 1.48
+    },
+    {
+      "word": "small",
+      "start": 1.48,
+      "end": 1.85
+    },
+    {
+      "word": "white",
+      "start": 1.85,
+      "end": 2.08
+    },
+    {
+      "word": "dog",
+      "start": 2.08,
+      "end": 2.44
+    }
+  ],
+  "s8_04": [
+    {
+      "word": "the",
+      "start": 0.3,
+      "end": 0.39
+    },
+    {
+      "word": "boy",
+      "start": 0.39,
+      "end": 0.76
+    },
+    {
+      "word": "is",
+      "start": 0.76,
+      "end": 0.88
+    },
+    {
+      "word": "looking",
+      "start": 0.88,
+      "end": 1.17
+    },
+    {
+      "word": "for",
+      "start": 1.17,
+      "end": 1.31
+    },
+    {
+      "word": "something",
+      "start": 1.31,
+      "end": 1.74
+    },
+    {
+      "word": "in",
+      "start": 1.74,
+      "end": 1.85
+    },
+    {
+      "word": "his",
+      "start": 1.85,
+      "end": 2.01
+    },
+    {
+      "word": "bag",
+      "start": 2.01,
+      "end": 2.48
+    }
+  ],
+  "s8_05": [
+    {
+      "word": "several",
+      "start": 0.15,
+      "end": 0.7
+    },
+    {
+      "word": "people",
+      "start": 0.7,
+      "end": 1.22
+    },
+    {
+      "word": "are",
+      "start": 1.25,
+      "end": 1.4
+    },
+    {
+      "word": "waiting",
+      "start": 1.4,
+      "end": 1.84
+    },
+    {
+      "word": "outside",
+      "start": 1.84,
+      "end": 2.24
+    },
+    {
+      "word": "the",
+      "start": 2.24,
+      "end": 2.32
+    },
+    {
+      "word": "building",
+      "start": 2.32,
+      "end": 2.77
+    }
+  ],
+  "s8_06": [
+    {
+      "word": "a",
+      "start": 0.37,
+      "end": 0.46
+    },
+    {
+      "word": "girl",
+      "start": 0.46,
+      "end": 0.85
+    },
+    {
+      "word": "is",
+      "start": 0.85,
+      "end": 1.03
+    },
+    {
+      "word": "talking",
+      "start": 1.03,
+      "end": 1.44
+    },
+    {
+      "word": "to",
+      "start": 1.44,
+      "end": 1.58
+    },
+    {
+      "word": "her",
+      "start": 1.58,
+      "end": 1.71
+    },
+    {
+      "word": "friend",
+      "start": 1.71,
+      "end": 2.22
+    },
+    {
+      "word": "near",
+      "start": 2.22,
+      "end": 2.43
+    },
+    {
+      "word": "the",
+      "start": 2.43,
+      "end": 2.54
+    },
+    {
+      "word": "station",
+      "start": 2.54,
+      "end": 3.15
+    }
+  ],
+  "s8_07": [
+    {
+      "word": "the",
+      "start": 0.2,
+      "end": 0.31
+    },
+    {
+      "word": "family",
+      "start": 0.31,
+      "end": 0.88
+    },
+    {
+      "word": "is",
+      "start": 0.88,
+      "end": 1.01
+    },
+    {
+      "word": "enjoying",
+      "start": 1.01,
+      "end": 1.5
+    },
+    {
+      "word": "a",
+      "start": 1.53,
+      "end": 1.6
+    },
+    {
+      "word": "picnic",
+      "start": 1.6,
+      "end": 2.16
+    },
+    {
+      "word": "in",
+      "start": 2.19,
+      "end": 2.34
+    },
+    {
+      "word": "the",
+      "start": 2.34,
+      "end": 2.42
+    },
+    {
+      "word": "park",
+      "start": 2.42,
+      "end": 2.94
+    }
+  ],
+  "s8_08": [
+    {
+      "word": "a",
+      "start": 0.26,
+      "end": 0.31
+    },
+    {
+      "word": "young",
+      "start": 0.31,
+      "end": 0.65
+    },
+    {
+      "word": "man",
+      "start": 0.65,
+      "end": 1.0
+    },
+    {
+      "word": "is",
+      "start": 1.0,
+      "end": 1.22
+    },
+    {
+      "word": "carrying",
+      "start": 1.22,
+      "end": 1.77
+    },
+    {
+      "word": "a",
+      "start": 1.82,
+      "end": 1.88
+    },
+    {
+      "word": "large",
+      "start": 1.88,
+      "end": 2.33
+    },
+    {
+      "word": "cardboard",
+      "start": 2.33,
+      "end": 2.79
+    },
+    {
+      "word": "box",
+      "start": 2.79,
+      "end": 3.27
+    }
+  ],
+  "s8_09": [
+    {
+      "word": "the",
+      "start": 0.32,
+      "end": 0.45
+    },
+    {
+      "word": "woman",
+      "start": 0.45,
+      "end": 0.86
+    },
+    {
+      "word": "is",
+      "start": 0.86,
+      "end": 1.02
+    },
+    {
+      "word": "standing",
+      "start": 1.02,
+      "end": 1.4
+    },
+    {
+      "word": "beside",
+      "start": 1.4,
+      "end": 1.78
+    },
+    {
+      "word": "a",
+      "start": 1.78,
+      "end": 1.83
+    },
+    {
+      "word": "bicycle",
+      "start": 1.83,
+      "end": 2.4
+    }
+  ],
+  "s8_10": [
+    {
+      "word": "is",
+      "start": 0.13,
+      "end": 0.27
+    },
+    {
+      "word": "the",
+      "start": 0.27,
+      "end": 0.35
+    },
+    {
+      "word": "family",
+      "start": 0.35,
+      "end": 0.79
+    },
+    {
+      "word": "enjoying",
+      "start": 0.79,
+      "end": 1.17
+    },
+    {
+      "word": "a",
+      "start": 1.17,
+      "end": 1.23
+    },
+    {
+      "word": "picnic",
+      "start": 1.23,
+      "end": 1.79
+    }
+  ],
+  "s8_11": [
+    {
+      "word": "are",
+      "start": 0.31,
+      "end": 0.42
+    },
+    {
+      "word": "the",
+      "start": 0.42,
+      "end": 0.51
+    },
+    {
+      "word": "people",
+      "start": 0.51,
+      "end": 0.87
+    },
+    {
+      "word": "waiting",
+      "start": 0.87,
+      "end": 1.23
+    },
+    {
+      "word": "outside",
+      "start": 1.23,
+      "end": 1.62
+    },
+    {
+      "word": "the",
+      "start": 1.62,
+      "end": 1.7
+    },
+    {
+      "word": "building",
+      "start": 1.7,
+      "end": 2.16
+    }
+  ],
+  "s8_12": [
+    {
+      "word": "is",
+      "start": 0.25,
+      "end": 0.57
+    },
+    {
+      "word": "the",
+      "start": 0.57,
+      "end": 0.7
+    },
+    {
+      "word": "woman",
+      "start": 0.7,
+      "end": 1.06
+    },
+    {
+      "word": "standing",
+      "start": 1.1,
+      "end": 1.78
+    },
+    {
+      "word": "beside",
+      "start": 1.78,
+      "end": 2.17
+    },
+    {
+      "word": "a",
+      "start": 2.17,
+      "end": 2.22
+    },
+    {
+      "word": "bicycle",
+      "start": 2.22,
+      "end": 2.84
+    }
+  ],
+  "s8_13": [
+    {
+      "word": "what",
+      "start": 0.23,
+      "end": 0.44
+    },
+    {
+      "word": "is",
+      "start": 0.44,
+      "end": 0.57
+    },
+    {
+      "word": "the",
+      "start": 0.57,
+      "end": 0.66
+    },
+    {
+      "word": "young",
+      "start": 0.66,
+      "end": 0.93
+    },
+    {
+      "word": "man",
+      "start": 0.93,
+      "end": 1.17
+    },
+    {
+      "word": "carrying",
+      "start": 1.17,
+      "end": 1.72
+    }
+  ],
+  "s8_14": [
+    {
+      "word": "where",
+      "start": 0.19,
+      "end": 0.68
+    },
+    {
+      "word": "are",
+      "start": 0.68,
+      "end": 0.81
+    },
+    {
+      "word": "the",
+      "start": 0.81,
+      "end": 0.93
+    },
+    {
+      "word": "children",
+      "start": 0.93,
+      "end": 1.42
+    },
+    {
+      "word": "walking",
+      "start": 1.42,
+      "end": 1.92
+    }
+  ],
+  "s8_15": [
+    {
+      "word": "who",
+      "start": 0.21,
+      "end": 0.45
+    },
+    {
+      "word": "is",
+      "start": 0.45,
+      "end": 0.59
+    },
+    {
+      "word": "standing",
+      "start": 0.59,
+      "end": 1.02
+    },
+    {
+      "word": "beside",
+      "start": 1.02,
+      "end": 1.36
+    },
+    {
+      "word": "the",
+      "start": 1.36,
+      "end": 1.43
+    },
+    {
+      "word": "bicycle",
+      "start": 1.43,
+      "end": 2.09
+    }
+  ]
+}
